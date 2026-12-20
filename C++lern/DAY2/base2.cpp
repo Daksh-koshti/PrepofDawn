@@ -65,7 +65,26 @@ int main() {
     std::cout << "Result: " << result1 << std::endl;
     std::cout << "Result: " << result2 << std::endl;
 
+    //cout = standard character output stream in C++ used to display output on the console
+    //cin = standard character input stream in C++ used to take input from the user through the console
+    //>> operator = insertion operator used to insert data into the output stream (cout)
+    //>> operator = extraction operator used to extract data from the input stream (cin)
+    //getline() = function used to read a line of text from the input stream (cin) and store it in a string variable
+
+    user username;
+    num_t userage;
+
+    std::cout << "Enter your name: ";
+    std ::getline(std::cin, username);
+
+    std::cout << "Enter your age: ";
+    std::cin >> userage;
 
     
- return 0;
+
+    std::cout << "hello " << username << " you are " << userage << " years old." << std::endl;
+
+
+return 0;
+
 }
