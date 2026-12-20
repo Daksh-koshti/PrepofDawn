@@ -12,6 +12,8 @@ int main() {
 
     num_t age = 21;
 
+    std::cout << "Age: " << age << std::endl;
+
      
 
 
