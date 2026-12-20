@@ -1,7 +1,8 @@
 #include<iostream>
+#include<string>
 
 typedef int num_t;
-
+using user= std::string;
 
 int main() {
 
@@ -11,10 +12,12 @@ int main() {
     (work better with template)*/
 
     num_t age = 21;
-
     std::cout << "Age: " << age << std::endl;
 
-     
+    user name = "daksh";
+    std::cout << "Name: " << name << std::endl;
+
+    std::cout << "My name is  "<< name << " and Im  " << age << " year old  " << std::endl;
 
 
 }
