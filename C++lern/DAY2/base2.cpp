@@ -3,6 +3,8 @@
 
 typedef int num_t;
 using user= std::string;
+using flow = float;
+
 
 int main() {
 
@@ -18,6 +20,33 @@ int main() {
     std::cout << "Name: " << name << std::endl;
 
     std::cout << "My name is  "<< name << " and Im  " << age << " year old  " << std::endl;
+    
+    //arthmetic operations (+,-,*,/,%, ++,--,+=,-=,*=,/=,%=)
+
+    //num_t students = 20;
+    flow students = 20;
+
+    //students = students + 5;
+    //students += 5;
+    //students++;
+
+    //students = students - 5;
+    //students -= 5;
+    //students--;
+
+    //students = students * 5;
+    //students *= 5;
+    //students*= students;
+
+    //students = students / 2;
+    students /= 3;
+    
+    //students = students % 2;
+    //students %= 3;
+
+    std::cout << "Total Students: " << students << std::endl;
+
+
 
 
 }
