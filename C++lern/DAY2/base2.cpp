@@ -46,6 +46,10 @@ int main() {
 
     std::cout << "Total Students: " << students << std::endl;
 
+    // arthmetic oprations with there precedence and associativity
+    //int result = 5 + 3 * 2 - 8 / 4;
+    int result = 5 + 3 * (2 - 8 / 4);
+    std::cout << "Result: " << result << std::endl;
 
 
  return 0;
