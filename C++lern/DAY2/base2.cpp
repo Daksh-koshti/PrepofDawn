@@ -3,7 +3,7 @@
 
 typedef int num_t;
 using user= std::string;
-using flow = float;
+using dob = double;
 
 
 int main() {
@@ -24,7 +24,7 @@ int main() {
     //arthmetic operations (+,-,*,/,%, ++,--,+=,-=,*=,/=,%=)
 
     //num_t students = 20;
-    flow students = 20;
+    dob students = 20;
 
     //students = students + 5;
     //students += 5;
@@ -51,6 +51,21 @@ int main() {
     int result = 5 + 3 * (2 - 8 / 4);
     std::cout << "Result: " << result << std::endl;
 
+    /* type conversion = converting one data type to another data type
+    implicit conversion = automatic conversion of one data type to another data type by the compiler
+    explicit conversion = manual conversion of one data type to another data type by the programmer (int)*/
 
+    num_t num1 = 8.909; // implicit conversion
+    std::cout << "Num1: " << num1 << std::endl;  //this will print 8 because it will convert float to int and remove the decimal part
+
+    num_t answer = (int) 79; // explicit conversion
+    num_t question = 100;
+    num_t result1 = answer/(double)question*100;
+    num_t result2 = answer/question*100;
+    std::cout << "Result: " << result1 << std::endl;
+    std::cout << "Result: " << result2 << std::endl;
+
+
+    
  return 0;
 }
