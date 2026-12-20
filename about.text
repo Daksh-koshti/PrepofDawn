@@ -1,0 +1,13 @@
+## C++ Learning Diary — Day 1 
+
+**Topics covered:**
+- Basic output with `std::cout` and `std::endl`
+- Core data types: `int`, `double`, `char`, `bool`, `std::string`
+- Read-only constants using `const` (`Cpi`, `Maxage`)
+- Namespaces and variable scope (`first::X`, `second::X`, local `X`, and `using namespace`)
+
+**Key takeaways:**
+- `int` drops decimals (`7.8` truncates to `7` instead of rounding), so use `double` for decimal values.
+- `char` holds only a single character (`'A'`); multi-character values like `"AB"` need `std::string`.
+- Local variables inside `main()` take priority over `using namespace` declarations with the same name. Using explicit scope (`first::X`) avoids naming conflicts.
+- `std::string` is cleaner without extra spaces (`std:: string` works, just less standard).
