@@ -84,6 +84,12 @@ int main() {
 
     std::cout << "hello " << username << " you are " << userage << " years old." << std::endl;
 
+    if (userage >=18){
+        std::cout<<"you are welcom to c++ programming world"<<std::endl;
+    } else {
+        std::cout<<"you are not welcom to c++ programming world"<<std::endl;
+    }
+
 
 return 0;
 
