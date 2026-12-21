@@ -11,3 +11,13 @@
 - `char` holds only a single character (`'A'`); multi-character values like `"AB"` need `std::string`.
 - Local variables inside `main()` take priority over `using namespace` declarations with the same name. Using explicit scope (`first::X`) avoids naming conflicts.
 - `std::string` is cleaner without extra spaces (`std:: string` works, just less standard).
+
+## C++ Learning Diary — Day 2 
+
+**Topics covered:**
+- Type aliases with `typedef` and `using` (`num_t`, `user`, `dob`)
+- Compound arithmetic operators (`+=`, `/=`, `%=`) and operator precedence
+- Implicit and explicit type conversions (including C-style casts)
+- Console I/O (`std::cout`, `std::cin`, `std::getline`) and basic `if`/`else` checks
+- Hypotenuse calculation using `<cmath>` (`pow` and `sqrt`)
+- Finding the largest of three values with `std::fmax` and checking even/odd with modulo
