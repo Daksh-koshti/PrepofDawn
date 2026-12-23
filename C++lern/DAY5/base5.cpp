@@ -33,13 +33,15 @@ int main(){
     username.clear();
 
     if (username.empty()) {
-     std::cout<<"its empty now";}
+     std::cout<<"its empty now\n";}
 
-     else {std::cout<<"its full";
+     else {std::cout<<"its full\n";
     
     };
 
     //do-while loop:- do the chunk of code first then check the conditions
+    //break:- to break the loop out if certen condition match
+    //countinue:- skip the perticully result or condition
 
     do {
         std::cout << "pls enter positive number";
@@ -50,14 +52,35 @@ int main(){
 
     //for-loop check the condition then loop
 
-    for(int i=1; i <=10; i++ ){
+    for(int i=1; i <=20; i++ ){
+
+        if(i==13) continue;
 
         std::cout<< i <<std::endl;
     };
 
+    //nested loop:- loops insid loop
 
-    
+    int row, colom; 
+    char symbol;
+    std::cout<<"enter the row: ";
+    std::cin>> row;
+    std::cout<<'\n';
 
+    std::cout<<"enter the colom: ";
+    std::cin>> colom;
+    std::cout<<'\n';
+
+    std::cout<<"enter the symbol: ";
+    std::cin>> symbol;
+    std::cout<<'\n';
+
+    for(int i=1; i <=row; i++){
+        for(int j=1; j <=colom; j++){
+            std::cout<< symbol;
+        }
+        std::cout<<'\n';
+    }
 
     return 0;
 }
