@@ -3,7 +3,7 @@
 
 int main(){
     std::string username;
-    int lo;
+    int num;
     /*string functions..
     name.lenth:- for length of a string
     name.empty:- check for empty space too
@@ -37,6 +37,22 @@ int main(){
 
      else {std::cout<<"its full";
     
+    };
+
+    //do-while loop:- do the chunk of code first then check the conditions
+
+    do {
+        std::cout << "pls enter positive number";
+        std::cin >> num;
+    } while (num <=0 );
+
+    std::cout <<"the number is " << num;
+
+    //for-loop check the condition then loop
+
+    for(int i=1; i <=10; i++ ){
+
+        std::cout<< i <<std::endl;
     };
 
 
