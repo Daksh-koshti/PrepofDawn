@@ -18,6 +18,10 @@ int main(){
 
     num % 2 == 1 ? std::cout<<"its odd" : std::cout<<"its even";
 
+    //&&:-AND-true when both are true
+    //||:-OR-true even when one is true
+    //!:- NOT-reverse whatever is
+
 
 
 
