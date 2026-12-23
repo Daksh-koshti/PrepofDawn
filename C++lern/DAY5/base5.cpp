@@ -20,7 +20,17 @@ int main(){
     std::cout<<"length is: "<< username.length()<<'\n'; 
 
     username.length() <= 12 ? std::cout<<"hello "<< username<<std::endl : std::cout<<"limit is 12 char only"<<std::endl;
-    //username.clear(0);
+    username.find(' ');
+    username.append("@temple");
+    username.insert(1,"zo");
+    username.erase(0,2);
+    std::cout << username <<'\n';
+
+
+
+
+
+    username.clear();
 
     if (username.empty()) {
      std::cout<<"its empty now";}
