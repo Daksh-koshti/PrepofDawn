@@ -20,6 +20,18 @@ int main(){
     std::cout<<"length is: "<< username.length()<<'\n'; 
 
     username.length() <= 12 ? std::cout<<"hello "<< username<<std::endl : std::cout<<"limit is 12 char only"<<std::endl;
+    //username.clear(0);
+
+    if (username.empty()) {
+     std::cout<<"its empty now";}
+
+     else {std::cout<<"its full";
+    
+    };
+
+
+    
+
 
     return 0;
 }
