@@ -1,7 +1,8 @@
 //return:- return the value back to the spot where you called
 // the encompassing function
 //overloaded function:- are those with same name diff work with change of parameter
-
+// local varible:- declare inside function or block {}
+//globle varible :- declear outside of any or all function {}
 
 #include<string>
 #include<iostream>
